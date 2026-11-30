@@ -14,4 +14,4 @@ jobs:
       - name: install linter
         run: pip install ruff
       - name: check the files for linting
-        run: ruff .
+        run: ruff check .
